@@ -12,7 +12,7 @@ import os
 
 LABEL = (
     "WARNING: This human runs on caffeine, spite, and deadlines. "
-    "Do not shake. Side effects include overthinking, naps, and "
+    "Do not shake. Side effects include overthinking, unscheduled naps, and "
     "finishing everything at 2 a.m."
 )
 
